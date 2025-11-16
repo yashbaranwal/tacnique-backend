@@ -5,7 +5,8 @@ const app = express()
 
 const allowedOrigins = [
     "http://localhost:3000",
-    "https://tacnique-frontend.vercel.app"
+    "https://tacnique-frontend.vercel.app",
+    "https://tacnique-backend-4iol.onrender.com"
     ]
 
 app.use(cors({
